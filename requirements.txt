@@ -1,7 +1,5 @@
-tensorflow
-flask
-pillow
-numpy
-scikit-learn
-werkzeug
+Flask
+tensorflow-cpu
+flask-mail
 gunicorn
+numpy

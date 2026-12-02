@@ -3,6 +3,18 @@ import os
 import time
 from werkzeug.utils import secure_filename
 import traceback
+import urllib.request
+import os
+
+# Model ka download link (aapke GitHub release se)
+MODEL_URL = "https://github.com/Poornima4424/AI-Image-Detector/releases/download/v1.0/ai_image_detector_model.h5"
+MODEL_PATH = 'ai_image_detector_model.h5'
+
+# Agar model file maujood nahi hai, toh download karein
+if not os.path.exists(MODEL_PATH):
+    print("Model file nahi mili, download ho rahi hai...")
+    urllib.request.urlretrieve(MODEL_URL, MODEL_PATH)
+    print("✅ Model download ho gaya!")
 
 # ==========================================
 # 1. ZAROORI IMPORTS
