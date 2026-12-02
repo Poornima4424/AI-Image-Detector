@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.h5
+*.h51
+static/uploads/
+*.zip
+.env
